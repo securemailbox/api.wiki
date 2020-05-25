@@ -2,7 +2,7 @@ Both the API and the [CLI](https://github.com/securemailbox/cli/) support projec
 
 * [poetry](https://python-poetry.org/) (recommended)
 * [pipenv](https://pipenv.pypa.io/en/latest/)
-* pip with/without a virtualenv (not recommended)
+* pip with virtualenv (not recommended)
 
 Note: this guide covers setting up a development environment for _development_. It is not intended to be a guide for building or running a production server.
 
