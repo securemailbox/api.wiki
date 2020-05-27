@@ -8,11 +8,17 @@ Note: this guide covers setting up a development environment for _development_. 
 
 ### Poetry (recommended)
 
-Installation is as easy as:
+Install poetry:
+```bash
+pip install poetry
+```
+
+Setup is as easy as:
 ```bash
 # Reads and installs dependencies from `poetry.lock`
 poetry install
 ```
+**Note**: this requires `pyproject.toml` and `poetry.lock` to be in the current working directory.
 
 Running the application is just another step:
 ```bash
@@ -22,10 +28,13 @@ poetry run flask run
 
 ### Pipenv
 
-Setup is quite similar to poetry
+Installation and setup is quite similar to poetry
 ```bash
+pip install pipenv
+
 pipenv install
 ```
+**Note**: this requires `Pipfile` and `Pipfile.lock` to be in the current working directory.
 
 ```bash
 # Assumes `DATABASE_URL` and `FLASK_APP` environment variables have been declared
